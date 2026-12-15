@@ -15,5 +15,6 @@ async function getAllOrders() {
     return data;
 }
 
-module.export = getAllOrders; 
+module.exports = getAllOrders; 
+
 
