@@ -1,7 +1,7 @@
 const  itemRepository = require('../repositories/itemRepository');
 //getting all items from the database
 async function getAllItems() {
-    return await itemRepository.getAllitems();
+    return await itemRepository.getAllItems();
 }
 
 async function getItemById(Itemid) {

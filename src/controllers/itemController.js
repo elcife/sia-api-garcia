@@ -1,6 +1,6 @@
-const itemRepository = require('../services/itemService');
+const itemService = require('../services/itemService');
 
-export async function getAllItems(req, res) {
+async function getAllItems(req, res) {
     try {
         
 
